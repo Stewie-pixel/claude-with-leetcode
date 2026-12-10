@@ -459,6 +459,14 @@
     "python": true
   },
   {
+    "problem": "Guess Number Higher or Lower",
+    "pattern": "Binary Search, Interactive",
+    "difficulty": "Easy",
+    "link": "guess-number-higher-or-lower",
+    "code": "0374",
+    "cpp": true
+  },
+  {
     "problem": "Decode String",
     "pattern": "String",
     "difficulty": "Medium",
@@ -659,6 +667,14 @@
     "cpp": true
   },
   {
+    "problem": "Keys and Rooms",
+    "pattern": "Depth-First Search, Breadth-First Search, Graph Theory",
+    "difficulty": "Medium",
+    "link": "keys-and-rooms",
+    "code": "0841",
+    "cpp": true
+  },
+  {
     "problem": "Guess the Word",
     "pattern": "Array, Math, String, Interactive, Game Theory",
     "difficulty": "Hard",
@@ -669,6 +685,14 @@
     "go": true,
     "ruby": true,
     "kotlin": true
+  },
+  {
+    "problem": "Buddy Strings",
+    "pattern": "Hash Table, String",
+    "difficulty": "Easy",
+    "link": "buddy-strings",
+    "code": "0859",
+    "python": true
   },
   {
     "problem": "Lemonade Change",
@@ -838,6 +862,14 @@
     "link": "minimum-flips-to-make-a-or-b-equal-to-c",
     "code": "1318",
     "cpp": true
+  },
+  {
+    "problem": "Sort the Matrix Diagonally",
+    "pattern": "Array, Sorting, Matrix",
+    "difficulty": "Medium",
+    "link": "sort-the-matrix-diagonally",
+    "code": "1329",
+    "python": true
   },
   {
     "problem": "Rank Transform of an Array",
@@ -1671,6 +1703,14 @@
     "difficulty": "Easy",
     "link": "smallest-missing-multiple-of-k",
     "code": "3718",
+    "cpp": true
+  },
+  {
+    "problem": "Maximum Alternating Sum of Squares",
+    "pattern": "Array, Greedy, Sorting",
+    "difficulty": "Medium",
+    "link": "maximum-alternating-sum-of-squares",
+    "code": "3727",
     "cpp": true
   },
   {
