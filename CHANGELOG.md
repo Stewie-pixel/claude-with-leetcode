@@ -6,6 +6,15 @@ The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and versions follow Semantic Versioning.
 
+## [0.5.3-nightly.20261211] - 2026-12-11
+
+### Updated
+- Update README table (02a2740)
+
+### Other
+- Update README table (02a2740)
+
+
 ## [0.5.3-nightly] - 2026-08-25
 
 ### Added
