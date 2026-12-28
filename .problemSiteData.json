@@ -507,6 +507,14 @@
     "cpp": true
   },
   {
+    "problem": "Minimum Number of Arrows to Burst Balloons",
+    "pattern": "Array, Greedy, Sorting",
+    "difficulty": "Medium",
+    "link": "minimum-number-of-arrows-to-burst-balloons",
+    "code": "0452",
+    "cpp": true
+  },
+  {
     "problem": "Island Perimeter",
     "pattern": "Array, Depth-First Search, Breadth-First Search, Matrix",
     "difficulty": "Easy",
